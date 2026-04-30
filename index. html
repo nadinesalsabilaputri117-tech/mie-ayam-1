@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nadine Mie Ayam</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .fade-in {
+      animation: fadeIn 1s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-green-500 to-blue-500 text-white p-6 shadow-lg">
+    <h1 class="text-2xl md:text-3xl font-bold">NAdine Mie Ayam</h1>
+    <p class="text-sm">Lezat • Gurih • Terjangkau</p>
+  </header>
+
+  <!-- Container -->
+  <div class="max-w-4xl mx-auto p-4 fade-in">
+
+    <!-- Info UMKM -->
+    <div class="bg-white rounded-2xl shadow-md p-6 mb-6 hover:shadow-xl transition">
+      <h2 class="text-xl font-semibold mb-4 text-green-600">Informasi UMKM</h2>
+
+      <p><strong>Nama Pemilik:</strong> nadine</p>
+      <p><strong>Alamat:</strong> Kemanggisan, Kec. Palmerah, Kota Jakarta Barat, DKI Jakarta 11480</p>
+      <p><strong>No. HP / WhatsApp:</strong> 0857-7856-0583</p>
+      <p><strong>Email:</strong> nadinesalsabilaputri02@gmail.com</p>
+      <p><strong>Kategori:</strong> Kuliner</p>
+      <p><strong>Jam Operasional:</strong> 10.00 - 21.00 WIB</p>
+    </div>
+
+    <!-- Deskripsi -->
+    <div class="bg-white rounded-2xl shadow-md p-6 mb-6 hover:shadow-xl transition">
+      <h2 class="text-xl font-semibold mb-4 text-blue-600">Deskripsi Usaha</h2>
+      <p>
+        Usaha mie ayam menyediakan hidangan mie ayam dengan cita rasa khas yang gurih dan lezat,
+        menggunakan bahan-bahan segar dan berkualitas. Disajikan dengan potongan ayam berbumbu spesial,
+        pangsit, dan kuah kaldu yang kaya rasa, menjadikan setiap porsi cocok untuk dinikmati semua kalangan.
+      </p>
+    </div>
+
+    <!-- Produk -->
+    <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-xl transition">
+      <h2 class="text-xl font-semibold mb-4 text-green-600">Daftar Produk</h2>
+
+      <div class="grid md:grid-cols-2 gap-4">
+
+        <!-- Produk 1 -->
+        <div class="border rounded-xl p-4 hover:scale-105 transition duration-300">
+          <h3 class="font-bold text-lg">Mie Ayam</h3>
+          <p class="text-green-600 font-semibold">Rp15.000</p>
+          <p class="text-sm mt-2">
+            Mie dengan topping ayam berbumbu gurih, disajikan bersama kuah kaldu hangat dan pelengkap seperti sayuran serta pangsit.
+          </p>
+        </div>
+
+        <!-- Produk 2 -->
+        <div class="border rounded-xl p-4 hover:scale-105 transition duration-300">
+          <h3 class="font-bold text-lg">Mie Ayam Bakso</h3>
+          <p class="text-green-600 font-semibold">Rp18.000</p>
+          <p class="text-sm mt-2">
+            Mie ayam dengan tambahan bakso kenyal dan kuah kaldu gurih yang lebih nikmat.
+          </p>
+        </div>
+
+        <!-- Produk 3 -->
+        <div class="border rounded-xl p-4 hover:scale-105 transition duration-300">
+          <h3 class="font-bold text-lg">Mie Ayam Ceker</h3>
+          <p class="text-green-600 font-semibold">Rp20.000</p>
+          <p class="text-sm mt-2">
+            Mie ayam dengan tambahan ceker empuk berbumbu khas yang lezat.
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-center p-4 text-sm text-gray-500">
+    © 2026 Nadine Mie Ayam
+  </footer>
+
+</body>
+</html> ki
